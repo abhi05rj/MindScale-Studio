@@ -1,0 +1,29 @@
+{
+  "target_date": "2026-12-06",
+  "plan_start_date": "2026-11-30",
+  "topic": "Universe",
+  "status": "queued",
+  "created_at": "2026-12-06T14:30:05.755372+00:00",
+  "updated_at": "2026-12-06T14:30:06.893566+00:00",
+  "content_package_ref": "output/content_packages/20261206T143005767088Z_universe.json",
+  "queue_item_id": "a4035f25-66ac-4146-ba45-0350190c47c4",
+  "last_error": null,
+  "status_history": [
+    {
+      "status": "planned",
+      "timestamp": "2026-12-06T14:30:05.755372+00:00"
+    },
+    {
+      "status": "generating",
+      "timestamp": "2026-12-06T14:30:05.755706+00:00"
+    },
+    {
+      "status": "generated",
+      "timestamp": "2026-12-06T14:30:06.885777+00:00"
+    },
+    {
+      "status": "queued",
+      "timestamp": "2026-12-06T14:30:06.893566+00:00"
+    }
+  ]
+}
