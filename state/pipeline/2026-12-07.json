@@ -1,0 +1,29 @@
+{
+  "target_date": "2026-12-07",
+  "plan_start_date": "2026-12-07",
+  "topic": "Space",
+  "status": "queued",
+  "created_at": "2026-12-07T17:12:42.220496+00:00",
+  "updated_at": "2026-12-07T17:12:43.391855+00:00",
+  "content_package_ref": "output/content_packages/20261207T171242241291Z_space.json",
+  "queue_item_id": "b16163bd-8acf-4ebf-a02b-c596f2bfae5e",
+  "last_error": null,
+  "status_history": [
+    {
+      "status": "planned",
+      "timestamp": "2026-12-07T17:12:42.220496+00:00"
+    },
+    {
+      "status": "generating",
+      "timestamp": "2026-12-07T17:12:42.220731+00:00"
+    },
+    {
+      "status": "generated",
+      "timestamp": "2026-12-07T17:12:43.385073+00:00"
+    },
+    {
+      "status": "queued",
+      "timestamp": "2026-12-07T17:12:43.391855+00:00"
+    }
+  ]
+}

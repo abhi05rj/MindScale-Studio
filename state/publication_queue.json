@@ -1212,6 +1212,18 @@
       "attempt_count": 0,
       "last_error": null,
       "pinterest_pin_id": null
+    },
+    {
+      "id": "b16163bd-8acf-4ebf-a02b-c596f2bfae5e",
+      "content_package_ref": "output/content_packages/20261207T171242241291Z_space.json",
+      "content_publish_date": "2026-12-07",
+      "scheduled_for": "2026-12-07T09:00:00+00:00",
+      "platform": "pinterest",
+      "status": "scheduled",
+      "created_at": "2026-12-07T17:12:43.386135+00:00",
+      "attempt_count": 0,
+      "last_error": null,
+      "pinterest_pin_id": null
     }
   ]
 }
