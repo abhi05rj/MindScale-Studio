@@ -1,0 +1,29 @@
+{
+  "target_date": "2026-12-08",
+  "plan_start_date": "2026-12-07",
+  "topic": "Time",
+  "status": "queued",
+  "created_at": "2026-12-08T16:51:55.110931+00:00",
+  "updated_at": "2026-12-08T16:51:55.909953+00:00",
+  "content_package_ref": "output/content_packages/20261208T165155116611Z_time.json",
+  "queue_item_id": "06cc2d5f-937b-4dc1-b53a-4504aaf1da5d",
+  "last_error": null,
+  "status_history": [
+    {
+      "status": "planned",
+      "timestamp": "2026-12-08T16:51:55.110931+00:00"
+    },
+    {
+      "status": "generating",
+      "timestamp": "2026-12-08T16:51:55.111134+00:00"
+    },
+    {
+      "status": "generated",
+      "timestamp": "2026-12-08T16:51:55.905554+00:00"
+    },
+    {
+      "status": "queued",
+      "timestamp": "2026-12-08T16:51:55.909953+00:00"
+    }
+  ]
+}
