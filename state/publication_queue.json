@@ -1236,6 +1236,18 @@
       "attempt_count": 0,
       "last_error": null,
       "pinterest_pin_id": null
+    },
+    {
+      "id": "3de51e46-2da1-4f8a-950b-e5a1be38c6fa",
+      "content_package_ref": "output/content_packages/20261209T190512461679Z_human-perspective.json",
+      "content_publish_date": "2026-12-09",
+      "scheduled_for": "2026-12-09T09:00:00+00:00",
+      "platform": "pinterest",
+      "status": "scheduled",
+      "created_at": "2026-12-09T19:05:13.405418+00:00",
+      "attempt_count": 0,
+      "last_error": null,
+      "pinterest_pin_id": null
     }
   ]
 }
