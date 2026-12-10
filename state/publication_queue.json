@@ -1248,6 +1248,18 @@
       "attempt_count": 0,
       "last_error": null,
       "pinterest_pin_id": null
+    },
+    {
+      "id": "cb6a1620-8b69-4a17-8d28-028cf795d319",
+      "content_package_ref": "output/content_packages/20261210T210008912602Z_ocean.json",
+      "content_publish_date": "2026-12-10",
+      "scheduled_for": "2026-12-10T09:00:00+00:00",
+      "platform": "pinterest",
+      "status": "scheduled",
+      "created_at": "2026-12-10T21:00:09.848021+00:00",
+      "attempt_count": 0,
+      "last_error": null,
+      "pinterest_pin_id": null
     }
   ]
 }
