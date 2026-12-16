@@ -1,0 +1,29 @@
+{
+  "target_date": "2026-12-16",
+  "plan_start_date": "2026-12-14",
+  "topic": "Human Perspective",
+  "status": "queued",
+  "created_at": "2026-12-16T01:20:34.583407+00:00",
+  "updated_at": "2026-12-16T01:20:35.718559+00:00",
+  "content_package_ref": "output/content_packages/20261216T012034596244Z_human-perspective.json",
+  "queue_item_id": "3c98b5d4-0a60-4662-bc47-576687ef87e6",
+  "last_error": null,
+  "status_history": [
+    {
+      "status": "planned",
+      "timestamp": "2026-12-16T01:20:34.583407+00:00"
+    },
+    {
+      "status": "generating",
+      "timestamp": "2026-12-16T01:20:34.583777+00:00"
+    },
+    {
+      "status": "generated",
+      "timestamp": "2026-12-16T01:20:35.710115+00:00"
+    },
+    {
+      "status": "queued",
+      "timestamp": "2026-12-16T01:20:35.718559+00:00"
+    }
+  ]
+}
