@@ -1,0 +1,29 @@
+{
+  "target_date": "2026-12-17",
+  "plan_start_date": "2026-12-14",
+  "topic": "Ocean",
+  "status": "queued",
+  "created_at": "2026-12-17T11:45:50.321034+00:00",
+  "updated_at": "2026-12-17T11:45:51.281211+00:00",
+  "content_package_ref": "output/content_packages/20261217T114550329496Z_ocean.json",
+  "queue_item_id": "e2a0175b-e538-41e8-bd8f-2468953e78de",
+  "last_error": null,
+  "status_history": [
+    {
+      "status": "planned",
+      "timestamp": "2026-12-17T11:45:50.321034+00:00"
+    },
+    {
+      "status": "generating",
+      "timestamp": "2026-12-17T11:45:50.321303+00:00"
+    },
+    {
+      "status": "generated",
+      "timestamp": "2026-12-17T11:45:51.274835+00:00"
+    },
+    {
+      "status": "queued",
+      "timestamp": "2026-12-17T11:45:51.281211+00:00"
+    }
+  ]
+}
