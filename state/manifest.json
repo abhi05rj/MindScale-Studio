@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "exported_at": "2026-12-17T11:45:55.171276+00:00",
+  "exported_at": "2026-12-18T11:26:43.470236+00:00",
   "image_artifact": {
-    "run_id": "50045274335",
-    "name": "mindscale-images-50045274335"
+    "run_id": "50285556807",
+    "name": "mindscale-images-50285556807"
   },
   "counts": {
     "content_plans": 18,
