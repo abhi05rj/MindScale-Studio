@@ -1464,6 +1464,18 @@
       "attempt_count": 0,
       "last_error": null,
       "pinterest_pin_id": null
+    },
+    {
+      "id": "de3dfb49-2f2b-4ee3-9112-b40d85a90e05",
+      "content_package_ref": "output/content_packages/20270102T122306727829Z_nature.json",
+      "content_publish_date": "2027-01-02",
+      "scheduled_for": "2027-01-02T09:00:00+00:00",
+      "platform": "pinterest",
+      "status": "scheduled",
+      "created_at": "2027-01-02T12:23:07.870565+00:00",
+      "attempt_count": 0,
+      "last_error": null,
+      "pinterest_pin_id": null
     }
   ]
 }

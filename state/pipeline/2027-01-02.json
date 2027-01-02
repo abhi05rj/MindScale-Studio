@@ -1,0 +1,29 @@
+{
+  "target_date": "2027-01-02",
+  "plan_start_date": "2026-12-28",
+  "topic": "Nature",
+  "status": "queued",
+  "created_at": "2027-01-02T12:23:06.704979+00:00",
+  "updated_at": "2027-01-02T12:23:07.879310+00:00",
+  "content_package_ref": "output/content_packages/20270102T122306727829Z_nature.json",
+  "queue_item_id": "de3dfb49-2f2b-4ee3-9112-b40d85a90e05",
+  "last_error": null,
+  "status_history": [
+    {
+      "status": "planned",
+      "timestamp": "2027-01-02T12:23:06.704979+00:00"
+    },
+    {
+      "status": "generating",
+      "timestamp": "2027-01-02T12:23:06.705422+00:00"
+    },
+    {
+      "status": "generated",
+      "timestamp": "2027-01-02T12:23:07.869915+00:00"
+    },
+    {
+      "status": "queued",
+      "timestamp": "2027-01-02T12:23:07.879310+00:00"
+    }
+  ]
+}
